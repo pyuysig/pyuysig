@@ -1,126 +1,168 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 640" width="420" height="640" role="img">
-<title>pyuysig · 100+ CVEs · Security Research, Open Source Tools, Automation</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 834" width="440" height="834" role="img">
+<title>pyuysig · 100+ CVEs · Security Researcher &amp; Developer</title>
 <rect width="100%" height="100%" rx="14" fill="#161b22"/>
 <g font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-variant-ligatures="none">
-<g transform="translate(122 15)" font-size="4.118" fill="#c9d1d9" xml:space="preserve"><text x="0" y="3.61" textLength="106.59" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text>
-<text x="0" y="8.12" textLength="121.46" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
-<text x="0" y="12.64" textLength="131.38" lengthAdjust="spacingAndGlyphs">                   <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:+++</tspan></text>
-<text x="0" y="17.15" textLength="136.34" lengthAdjust="spacingAndGlyphs">                <tspan fill="#df794e">++:..:..:..:..:..:..:..:..:..:..:..:.++</tspan></text>
-<text x="0" y="21.66" textLength="143.77" lengthAdjust="spacingAndGlyphs">             <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
-<text x="0" y="26.17" textLength="148.73" lengthAdjust="spacingAndGlyphs">           <tspan fill="#df794e">++:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
-<text x="0" y="30.69" textLength="153.69" lengthAdjust="spacingAndGlyphs">         <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
-<text x="0" y="35.20" textLength="156.17" lengthAdjust="spacingAndGlyphs">        <tspan fill="#df794e">+..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..+</tspan></text>
-<text x="0" y="39.71" textLength="161.13" lengthAdjust="spacingAndGlyphs">      <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:</tspan>  <tspan fill="#df794e">......</tspan>  <tspan fill="#df794e">.:..:..:..:..:.++</tspan></text>
-<text x="0" y="44.23" textLength="163.61" lengthAdjust="spacingAndGlyphs">     <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..</tspan>  <tspan fill="#df794e">:</tspan>=<tspan fill="#df794e">+</tspan>*#%######*=-<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">..:..:..:..:++</tspan></text>
-<text x="0" y="48.74" textLength="166.08" lengthAdjust="spacingAndGlyphs">    <tspan fill="#df794e">++..:..:..:..:..:..:..:.</tspan>     <tspan fill="#df794e">:</tspan>%%#####***####**##<tspan fill="#df794e">+:</tspan> <tspan fill="#df794e">.:..:</tspan>    <tspan fill="#df794e">.++</tspan></text>
-<text x="0" y="53.25" textLength="168.56" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">++..:..:..:..:..:..:..:</tspan>        =%##<tspan fill="#df794e">+:</tspan>    -####***=<tspan fill="#df794e">++.</tspan> <tspan fill="#df794e">.:.</tspan>     <tspan fill="#df794e">.++</tspan></text>
-<text x="0" y="57.76" textLength="168.56" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">+..:..:..:..:..:</tspan>   <tspan fill="#df794e">..</tspan>           %*<tspan fill="#df794e">.</tspan>       -###**<tspan fill="#df794e">+</tspan>---=-  <tspan fill="#df794e">.</tspan>  -   <tspan fill="#df794e">:+</tspan></text>
-<text x="0" y="62.28" textLength="171.04" lengthAdjust="spacingAndGlyphs">  <tspan fill="#df794e">+..:..:..:..</tspan> <tspan fill="#df794e">.:</tspan>=*#%###<tspan fill="#df794e">.</tspan>         <tspan fill="#df794e">.</tspan>*<tspan fill="#df794e">.</tspan>        <tspan fill="#df794e">.</tspan>###**<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+</tspan>#<tspan fill="#df794e">+</tspan>  -<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">..+</tspan></text>
-<text x="0" y="66.79" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">++.:..:..:</tspan> <tspan fill="#df794e">.</tspan>=#%%#%%%%#<tspan fill="#df794e">+</tspan>          <tspan fill="#df794e">.</tspan>          <tspan fill="#df794e">:</tspan>####*<tspan fill="#df794e">+</tspan>-----=#-  <tspan fill="#df794e">.</tspan>-<tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">:++</tspan></text>
-<text x="0" y="71.30" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+.:..:..</tspan> <tspan fill="#df794e">.+</tspan>#%%%%##%%%#-         <tspan fill="#df794e">:</tspan>*           <tspan fill="#df794e">.</tspan>*##**------=<tspan fill="#df794e">.</tspan>   --  <tspan fill="#df794e">..+</tspan></text>
-<text x="0" y="75.82" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+:..:..</tspan> <tspan fill="#df794e">+</tspan>%%#%%%%##%%%%<tspan fill="#df794e">+</tspan>        -#*         =#*###**=-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">.</tspan>-   <tspan fill="#df794e">:+</tspan></text>
-<text x="0" y="80.33" textLength="176.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">++..:..</tspan> *%@%%#%%%###%%%#-     <tspan fill="#df794e">.+</tspan>%%#<tspan fill="#df794e">.</tspan>       <tspan fill="#df794e">+</tspan>##*####*=-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">.</tspan>   -<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">.++</tspan></text>
-<text x="0" y="84.84" textLength="176.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+..:..</tspan> *%%%%%#%-   <tspan fill="#df794e">.+</tspan>%%%#*<tspan fill="#df794e">+</tspan>=**##%%#*<tspan fill="#df794e">.</tspan>    -*#%##*####<tspan fill="#df794e">+</tspan>-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">:.</tspan>   <tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">.:+</tspan></text>
-<text x="0" y="89.35" textLength="176.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+.:..</tspan> #%%%%%%%#=<tspan fill="#df794e">.</tspan>   =%%%###%%%###%%###*########**###<tspan fill="#df794e">+</tspan>-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">..:</tspan>    <tspan fill="#df794e">.:.+</tspan></text>
-<text x="0" y="93.87" textLength="176.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+:..::</tspan>@%%%%%%%#%%%%##%%%%##%%%###%%####%%#######*###*-----= <tspan fill="#df794e">.:..</tspan>  <tspan fill="#df794e">.:..+</tspan></text>
-<text x="0" y="98.38" textLength="176.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">++.:.</tspan>-@%%%%%%%%#%%%%##%%%###%%####%%####%#######**##<tspan fill="#df794e">+</tspan>----== <tspan fill="#df794e">:..:..:..++</tspan></text>
-<text x="0" y="102.89" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+:..:</tspan>%@%%%%%%%##%%%##%%%%##%%%###%%####%%#######**#-----<tspan fill="#df794e">+.</tspan> <tspan fill="#df794e">..:..:..:+</tspan></text>
-<text x="0" y="107.41" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+..:.</tspan>*%%%#%%%%##%%%%##%%%###%%####%%####%##*####**<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+</tspan> <tspan fill="#df794e">..:..:..:.+</tspan></text>
-<text x="0" y="111.92" textLength="173.52" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">++:.</tspan>  *#%#%%%%%##%%%###%%%##%%%###%%####%####*-#*<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+...:..:..:.++</tspan></text>
-<text x="0" y="116.43" textLength="171.04" lengthAdjust="spacingAndGlyphs">  <tspan fill="#df794e">+..:.</tspan> =**##%%%##%%%%##%%%###%%####%%####%#*-<tspan fill="#df794e">.+</tspan>#<tspan fill="#df794e">+</tspan>=----<tspan fill="#df794e">+.</tspan> <tspan fill="#df794e">.:..:..:..+</tspan></text>
-<text x="0" y="120.94" textLength="168.56" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">+:..:</tspan>  -<tspan fill="#df794e">+</tspan>*#%%%##%%####%%###%%%###%%#-<tspan fill="#df794e">:</tspan>--<tspan fill="#df794e">::</tspan>=**<tspan fill="#df794e">+</tspan>----== <tspan fill="#df794e">..:..:..:..+</tspan></text>
-<text x="0" y="125.46" textLength="168.56" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">++.:..:.</tspan>  <tspan fill="#df794e">:</tspan>=<tspan fill="#df794e">+</tspan>*****##*#######%%####%%######*<tspan fill="#df794e">+</tspan>=---=-<tspan fill="#df794e">.</tspan> <tspan fill="#df794e">..:..:..:..++</tspan></text>
-<text x="0" y="129.97" textLength="166.08" lengthAdjust="spacingAndGlyphs">    <tspan fill="#df794e">++..:..:..:</tspan>    <tspan fill="#df794e">..::::</tspan>--<tspan fill="#df794e">+++</tspan>**###*####****<tspan fill="#df794e">+</tspan>=----<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">:..:..:..:..++</tspan></text>
-<text x="0" y="134.48" textLength="163.61" lengthAdjust="spacingAndGlyphs">     <tspan fill="#df794e">++:..:..:..:..:..:..:..</tspan>   <tspan fill="#df794e">..:::</tspan>-===-<tspan fill="#df794e">::....</tspan>  <tspan fill="#df794e">:..:..:..:..:..++</tspan></text>
-<text x="0" y="138.99" textLength="161.13" lengthAdjust="spacingAndGlyphs">      <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
-<text x="0" y="143.51" textLength="156.17" lengthAdjust="spacingAndGlyphs">        <tspan fill="#df794e">+..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..+</tspan></text>
-<text x="0" y="148.02" textLength="153.69" lengthAdjust="spacingAndGlyphs">         <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:.++</tspan></text>
-<text x="0" y="152.53" textLength="148.73" lengthAdjust="spacingAndGlyphs">           <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:++</tspan></text>
-<text x="0" y="157.05" textLength="143.77" lengthAdjust="spacingAndGlyphs">             <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
-<text x="0" y="161.56" textLength="136.34" lengthAdjust="spacingAndGlyphs">                <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:++</tspan></text>
-<text x="0" y="166.07" textLength="131.38" lengthAdjust="spacingAndGlyphs">                  <tspan fill="#df794e">+++:..:..:..:..:..:..:..:..:..:.+++</tspan></text>
-<text x="0" y="170.58" textLength="121.46" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
-<text x="0" y="175.10" textLength="106.59" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text></g>
-<text x="18" y="222" fill="#ff7900" font-size="14.5" font-weight="bold">ryx2zvn0@github</text>
-<path d="M158.36 217.36H403" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="18" y="243" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="243" fill="#ff7900" font-size="14.5" >User</text>
-<text x="70.635" y="243" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="243" fill="#a5d6ff" font-size="14.5" text-anchor="end">@pyuysig</text>
-<path d="M90.8117 241.6H322.293" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="264" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="264" fill="#ff7900" font-size="14.5" >Joined</text>
-<text x="88.18" y="264" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="264" fill="#a5d6ff" font-size="14.5" text-anchor="end">04 Mar 2022</text>
-<path d="M108.357 262.6H295.976" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="285" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="285" fill="#ff7900" font-size="14.5" >Uptime</text>
-<text x="88.18" y="285" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="285" fill="#a5d6ff" font-size="14.5" text-anchor="end">4 years, 9 months, 10 days</text>
-<path d="M108.357 283.6H164.388" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="306" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="18" y="327" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="327" fill="#ff7900" font-size="14.5" >Interests[0]</text>
-<text x="140.815" y="327" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="327" fill="#a5d6ff" font-size="14.5" text-anchor="end">Security Research</text>
-<path d="M160.992 325.6H243.341" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="348" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="348" fill="#ff7900" font-size="14.5" >Interests[1]</text>
-<text x="140.815" y="348" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="348" fill="#a5d6ff" font-size="14.5" text-anchor="end">Open Source Tools</text>
-<path d="M160.992 346.6H243.341" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="369" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="369" fill="#ff7900" font-size="14.5" >Interests[2]</text>
-<text x="140.815" y="369" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="369" fill="#a5d6ff" font-size="14.5" text-anchor="end">Automation</text>
-<path d="M160.992 367.6H304.748" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="390" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="18" y="411" fill="#c9d1d9" font-size="14.5" >─ Security Research</text>
-<path d="M193.45 406.36H403" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="18" y="432" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="432" fill="#ff7900" font-size="14.5" >CVEs</text>
-<text x="70.635" y="432" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="432" fill="#56d364" font-size="16.5" text-anchor="end" font-weight="bold">100+</text>
-<path d="M90.8117 430.6H357.383" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="453" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="453" fill="#ff7900" font-size="14.5" >Public Notes</text>
-<text x="140.815" y="453" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="453" fill="#a5d6ff" font-size="14.5" text-anchor="end">gist.github.com/pyuysig</text>
-<path d="M160.992 451.6H190.706" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="474" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="474" fill="#ff7900" font-size="14.5" >Format</text>
-<text x="88.18" y="474" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="474" fill="#a5d6ff" font-size="14.5" text-anchor="end">Markdown</text>
-<path d="M108.357 472.6H322.293" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="495" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="495" fill="#ff7900" font-size="14.5" >Latest Note</text>
-<text x="132.042" y="495" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="495" fill="#a5d6ff" font-size="14.5" text-anchor="end">CVE-2026-50892</text>
-<path d="M152.219 493.6H269.658" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="516" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="18" y="537" fill="#c9d1d9" font-size="14.5" >─ GitHub Stats · 14 Dec 2026</text>
-<path d="M272.402 532.36H403" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="18" y="558" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="558" fill="#ff7900" font-size="14.5" >Public Gists</text>
-<text x="140.815" y="558" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="196.464" y="558" fill="#a5d6ff" font-size="14.5" text-anchor="end">26</text>
-<path d="M160.992 556.6H168.392" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="210.5" y="558" fill="#c9d1d9" font-size="14.5" text-anchor="middle">|</text>
-<text x="224.536" y="558" fill="#ff7900" font-size="14.5" >Starred</text>
-<text x="285.943" y="558" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="558" fill="#a5d6ff" font-size="14.5" text-anchor="end">410</text>
-<path d="M306.12 556.6H366.156" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="579" fill="#647487" font-size="14.5" font-weight="bold">.</text>
-<text x="35.545" y="579" fill="#ff7900" font-size="14.5" >Followers</text>
-<text x="114.497" y="579" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="196.464" y="579" fill="#a5d6ff" font-size="14.5" text-anchor="end">3</text>
-<path d="M134.674 577.6H177.165" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="210.5" y="579" fill="#c9d1d9" font-size="14.5" text-anchor="middle">|</text>
-<text x="224.536" y="579" fill="#ff7900" font-size="14.5" >Following</text>
-<text x="303.488" y="579" fill="#c9d1d9" font-size="14.5" >:</text>
-<text x="403" y="579" fill="#a5d6ff" font-size="14.5" text-anchor="end">28</text>
-<path d="M323.665 577.6H374.928" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
-<text x="18" y="617.85" fill="#ff7900" font-size="14.5" font-weight="bold">&gt;</text>
-<rect x="35.545" y="615.85" width="8.7725" height="2.5" fill="#ff7900"/>
+<g transform="translate(135 15)" font-size="3.977" fill="#c9d1d9" xml:space="preserve"><text x="0" y="3.49" textLength="102.96" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text>
+<text x="0" y="7.85" textLength="117.32" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
+<text x="0" y="12.21" textLength="126.90" lengthAdjust="spacingAndGlyphs">                   <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:+++</tspan></text>
+<text x="0" y="16.56" textLength="131.69" lengthAdjust="spacingAndGlyphs">                <tspan fill="#df794e">++:..:..:..:..:..:..:..:..:..:..:..:.++</tspan></text>
+<text x="0" y="20.92" textLength="138.87" lengthAdjust="spacingAndGlyphs">             <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
+<text x="0" y="25.28" textLength="143.66" lengthAdjust="spacingAndGlyphs">           <tspan fill="#df794e">++:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
+<text x="0" y="29.64" textLength="148.45" lengthAdjust="spacingAndGlyphs">         <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
+<text x="0" y="34.00" textLength="150.85" lengthAdjust="spacingAndGlyphs">        <tspan fill="#df794e">+..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..+</tspan></text>
+<text x="0" y="38.36" textLength="155.63" lengthAdjust="spacingAndGlyphs">      <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:</tspan>  <tspan fill="#df794e">......</tspan>  <tspan fill="#df794e">.:..:..:..:..:.++</tspan></text>
+<text x="0" y="42.72" textLength="158.03" lengthAdjust="spacingAndGlyphs">     <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..</tspan>  <tspan fill="#df794e">:</tspan>=<tspan fill="#df794e">+</tspan>*#%######*=-<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">..:..:..:..:++</tspan></text>
+<text x="0" y="47.08" textLength="160.42" lengthAdjust="spacingAndGlyphs">    <tspan fill="#df794e">++..:..:..:..:..:..:..:.</tspan>     <tspan fill="#df794e">:</tspan>%%#####***####**##<tspan fill="#df794e">+:</tspan> <tspan fill="#df794e">.:..:</tspan>    <tspan fill="#df794e">.++</tspan></text>
+<text x="0" y="51.44" textLength="162.82" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">++..:..:..:..:..:..:..:</tspan>        =%##<tspan fill="#df794e">+:</tspan>    -####***=<tspan fill="#df794e">++.</tspan> <tspan fill="#df794e">.:.</tspan>     <tspan fill="#df794e">.++</tspan></text>
+<text x="0" y="55.79" textLength="162.82" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">+..:..:..:..:..:</tspan>   <tspan fill="#df794e">..</tspan>           %*<tspan fill="#df794e">.</tspan>       -###**<tspan fill="#df794e">+</tspan>---=-  <tspan fill="#df794e">.</tspan>  -   <tspan fill="#df794e">:+</tspan></text>
+<text x="0" y="60.15" textLength="165.21" lengthAdjust="spacingAndGlyphs">  <tspan fill="#df794e">+..:..:..:..</tspan> <tspan fill="#df794e">.:</tspan>=*#%###<tspan fill="#df794e">.</tspan>         <tspan fill="#df794e">.</tspan>*<tspan fill="#df794e">.</tspan>        <tspan fill="#df794e">.</tspan>###**<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+</tspan>#<tspan fill="#df794e">+</tspan>  -<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">..+</tspan></text>
+<text x="0" y="64.51" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">++.:..:..:</tspan> <tspan fill="#df794e">.</tspan>=#%%#%%%%#<tspan fill="#df794e">+</tspan>          <tspan fill="#df794e">.</tspan>          <tspan fill="#df794e">:</tspan>####*<tspan fill="#df794e">+</tspan>-----=#-  <tspan fill="#df794e">.</tspan>-<tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">:++</tspan></text>
+<text x="0" y="68.87" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+.:..:..</tspan> <tspan fill="#df794e">.+</tspan>#%%%%##%%%#-         <tspan fill="#df794e">:</tspan>*           <tspan fill="#df794e">.</tspan>*##**------=<tspan fill="#df794e">.</tspan>   --  <tspan fill="#df794e">..+</tspan></text>
+<text x="0" y="73.23" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+:..:..</tspan> <tspan fill="#df794e">+</tspan>%%#%%%%##%%%%<tspan fill="#df794e">+</tspan>        -#*         =#*###**=-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">.</tspan>-   <tspan fill="#df794e">:+</tspan></text>
+<text x="0" y="77.59" textLength="170.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">++..:..</tspan> *%@%%#%%%###%%%#-     <tspan fill="#df794e">.+</tspan>%%#<tspan fill="#df794e">.</tspan>       <tspan fill="#df794e">+</tspan>##*####*=-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">.</tspan>   -<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">.++</tspan></text>
+<text x="0" y="81.95" textLength="170.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+..:..</tspan> *%%%%%#%-   <tspan fill="#df794e">.+</tspan>%%%#*<tspan fill="#df794e">+</tspan>=**##%%#*<tspan fill="#df794e">.</tspan>    -*#%##*####<tspan fill="#df794e">+</tspan>-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">:.</tspan>   <tspan fill="#df794e">.</tspan>  <tspan fill="#df794e">.:+</tspan></text>
+<text x="0" y="86.31" textLength="170.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+.:..</tspan> #%%%%%%%#=<tspan fill="#df794e">.</tspan>   =%%%###%%%###%%###*########**###<tspan fill="#df794e">+</tspan>-----<tspan fill="#df794e">:</tspan> <tspan fill="#df794e">..:</tspan>    <tspan fill="#df794e">.:.+</tspan></text>
+<text x="0" y="90.67" textLength="170.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">+:..::</tspan>@%%%%%%%#%%%%##%%%%##%%%###%%####%%#######*###*-----= <tspan fill="#df794e">.:..</tspan>  <tspan fill="#df794e">.:..+</tspan></text>
+<text x="0" y="95.03" textLength="170.00" lengthAdjust="spacingAndGlyphs"><tspan fill="#df794e">++.:.</tspan>-@%%%%%%%%#%%%%##%%%###%%####%%####%#######**##<tspan fill="#df794e">+</tspan>----== <tspan fill="#df794e">:..:..:..++</tspan></text>
+<text x="0" y="99.38" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+:..:</tspan>%@%%%%%%%##%%%##%%%%##%%%###%%####%%#######**#-----<tspan fill="#df794e">+.</tspan> <tspan fill="#df794e">..:..:..:+</tspan></text>
+<text x="0" y="103.74" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">+..:.</tspan>*%%%#%%%%##%%%%##%%%###%%####%%####%##*####**<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+</tspan> <tspan fill="#df794e">..:..:..:.+</tspan></text>
+<text x="0" y="108.10" textLength="167.61" lengthAdjust="spacingAndGlyphs"> <tspan fill="#df794e">++:.</tspan>  *#%#%%%%%##%%%###%%%##%%%###%%####%####*-#*<tspan fill="#df794e">+</tspan>----=<tspan fill="#df794e">+...:..:..:.++</tspan></text>
+<text x="0" y="112.46" textLength="165.21" lengthAdjust="spacingAndGlyphs">  <tspan fill="#df794e">+..:.</tspan> =**##%%%##%%%%##%%%###%%####%%####%#*-<tspan fill="#df794e">.+</tspan>#<tspan fill="#df794e">+</tspan>=----<tspan fill="#df794e">+.</tspan> <tspan fill="#df794e">.:..:..:..+</tspan></text>
+<text x="0" y="116.82" textLength="162.82" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">+:..:</tspan>  -<tspan fill="#df794e">+</tspan>*#%%%##%%####%%###%%%###%%#-<tspan fill="#df794e">:</tspan>--<tspan fill="#df794e">::</tspan>=**<tspan fill="#df794e">+</tspan>----== <tspan fill="#df794e">..:..:..:..+</tspan></text>
+<text x="0" y="121.18" textLength="162.82" lengthAdjust="spacingAndGlyphs">   <tspan fill="#df794e">++.:..:.</tspan>  <tspan fill="#df794e">:</tspan>=<tspan fill="#df794e">+</tspan>*****##*#######%%####%%######*<tspan fill="#df794e">+</tspan>=---=-<tspan fill="#df794e">.</tspan> <tspan fill="#df794e">..:..:..:..++</tspan></text>
+<text x="0" y="125.54" textLength="160.42" lengthAdjust="spacingAndGlyphs">    <tspan fill="#df794e">++..:..:..:</tspan>    <tspan fill="#df794e">..::::</tspan>--<tspan fill="#df794e">+++</tspan>**###*####****<tspan fill="#df794e">+</tspan>=----<tspan fill="#df794e">:</tspan>  <tspan fill="#df794e">:..:..:..:..++</tspan></text>
+<text x="0" y="129.90" textLength="158.03" lengthAdjust="spacingAndGlyphs">     <tspan fill="#df794e">++:..:..:..:..:..:..:..</tspan>   <tspan fill="#df794e">..:::</tspan>-===-<tspan fill="#df794e">::....</tspan>  <tspan fill="#df794e">:..:..:..:..:..++</tspan></text>
+<text x="0" y="134.26" textLength="155.63" lengthAdjust="spacingAndGlyphs">      <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
+<text x="0" y="138.62" textLength="150.85" lengthAdjust="spacingAndGlyphs">        <tspan fill="#df794e">+..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..+</tspan></text>
+<text x="0" y="142.97" textLength="148.45" lengthAdjust="spacingAndGlyphs">         <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:.++</tspan></text>
+<text x="0" y="147.33" textLength="143.66" lengthAdjust="spacingAndGlyphs">           <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..:..:++</tspan></text>
+<text x="0" y="151.69" textLength="138.87" lengthAdjust="spacingAndGlyphs">             <tspan fill="#df794e">++..:..:..:..:..:..:..:..:..:..:..:..:..:..++</tspan></text>
+<text x="0" y="156.05" textLength="131.69" lengthAdjust="spacingAndGlyphs">                <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:..:..:++</tspan></text>
+<text x="0" y="160.41" textLength="126.90" lengthAdjust="spacingAndGlyphs">                  <tspan fill="#df794e">+++:..:..:..:..:..:..:..:..:..:.+++</tspan></text>
+<text x="0" y="164.77" textLength="117.32" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
+<text x="0" y="169.13" textLength="102.96" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text></g>
+<text x="16" y="215" fill="#ff7900" font-size="14.5" font-weight="bold">ryx2zvn0@pyuysig</text>
+<path d="M165.132 210.36H423" stroke="#c9d1d9" stroke-width="1.4"/>
+<text x="16" y="235" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="235" fill="#ff7900" font-size="14.5" >OS</text>
+<text x="51.09" y="235" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="235" fill="#a5d6ff" font-size="14.5" text-anchor="end">macOS</text>
+<path d="M71.2668 233.6H368.611" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="255" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="255" fill="#ff7900" font-size="14.5" >Uptime</text>
+<text x="86.18" y="255" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="255" fill="#a5d6ff" font-size="14.5" text-anchor="end">4 years, 9 months, 10 days</text>
+<path d="M106.357 253.6H184.388" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="275" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="275" fill="#ff7900" font-size="14.5" >Host</text>
+<text x="68.635" y="275" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="275" fill="#a5d6ff" font-size="14.5" text-anchor="end">github.com/pyuysig</text>
+<path d="M88.8117 273.6H254.568" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="295" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="295" fill="#ff7900" font-size="14.5" >Kernel</text>
+<text x="86.18" y="295" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="295" fill="#a5d6ff" font-size="14.5" text-anchor="end">Security Researcher &amp; Developer</text>
+<path d="M106.357 293.6H140.526" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="315" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="315" fill="#ff7900" font-size="14.5" >CVEs</text>
+<text x="68.635" y="315" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="315" fill="#56d364" font-size="16.5" text-anchor="end" font-weight="bold">100+</text>
+<path d="M88.8117 313.6H377.383" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="335" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="16" y="355" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="355" fill="#ff7900" font-size="14.5" >Programming</text>
+<text x="130.042" y="355" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="355" fill="#a5d6ff" font-size="14.5" text-anchor="end">TypeScript, Go, Python, C++</text>
+<path d="M150.219 353.6H175.616" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="375" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="375" fill="#ff7900" font-size="14.5" >Web &amp; Data</text>
+<text x="121.27" y="375" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="375" fill="#a5d6ff" font-size="14.5" text-anchor="end">HTML, CSS, SQL, YAML, GraphQL</text>
+<path d="M141.447 373.6H158.071" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="395" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="16" y="415" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="415" fill="#ff7900" font-size="14.5" >Focus.Code</text>
+<text x="121.27" y="415" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="415" fill="#a5d6ff" font-size="14.5" text-anchor="end">Secure Code Review</text>
+<path d="M141.447 413.6H254.568" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="435" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="435" fill="#ff7900" font-size="14.5" >Focus.Research</text>
+<text x="156.36" y="435" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="435" fill="#a5d6ff" font-size="14.5" text-anchor="end">Vulnerability Discovery</text>
+<path d="M176.537 433.6H210.706" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="455" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="455" fill="#ff7900" font-size="14.5" >Focus.AI</text>
+<text x="103.725" y="455" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="455" fill="#a5d6ff" font-size="14.5" text-anchor="end">LLM Agent Security</text>
+<path d="M123.902 453.6H254.568" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="475" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="475" fill="#ff7900" font-size="14.5" >Focus.Defense</text>
+<text x="147.587" y="475" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="475" fill="#a5d6ff" font-size="14.5" text-anchor="end">Cyber Deception &amp; Honeypots</text>
+<path d="M167.764 473.6H175.616" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="495" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="495" fill="#ff7900" font-size="14.5" >Focus.Threats</text>
+<text x="147.587" y="495" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="495" fill="#a5d6ff" font-size="14.5" text-anchor="end">Malware Analysis</text>
+<path d="M167.764 493.6H272.113" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="515" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="515" fill="#ff7900" font-size="14.5" >Focus.Testing</text>
+<text x="147.587" y="515" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="515" fill="#a5d6ff" font-size="14.5" text-anchor="end">Penetration Testing</text>
+<path d="M167.764 513.6H245.796" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="535" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="535" fill="#ff7900" font-size="14.5" >Focus.Ops</text>
+<text x="112.497" y="535" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="535" fill="#a5d6ff" font-size="14.5" text-anchor="end">Red &amp; Blue Team Exercises</text>
+<path d="M132.674 533.6H193.161" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="555" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="16" y="575" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="575" fill="#ff7900" font-size="14.5" >Dev.AI</text>
+<text x="86.18" y="575" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="575" fill="#a5d6ff" font-size="14.5" text-anchor="end">AI Agents &amp; Automation</text>
+<path d="M106.357 573.6H219.478" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="595" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="595" fill="#ff7900" font-size="14.5" >Dev.Tools</text>
+<text x="112.497" y="595" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="595" fill="#a5d6ff" font-size="14.5" text-anchor="end">Open Source Security Tools</text>
+<path d="M132.674 593.6H184.388" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="615" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="615" fill="#ff7900" font-size="14.5" >Dev.OffSec</text>
+<text x="121.27" y="615" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="615" fill="#a5d6ff" font-size="14.5" text-anchor="end">Malware Dev &amp; AV Evasion</text>
+<path d="M141.447 613.6H201.933" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="635" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="16" y="655" fill="#c9d1d9" font-size="14.5" >─ Contact</text>
+<path d="M103.725 650.36H423" stroke="#c9d1d9" stroke-width="1.4"/>
+<text x="16" y="675" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="675" fill="#ff7900" font-size="14.5" >Email</text>
+<text x="77.4075" y="675" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="675" fill="#a5d6ff" font-size="14.5" text-anchor="end">yu4ys@outlook.com</text>
+<path d="M97.5842 673.6H263.341" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="695" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="16" y="715" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="715" fill="#ff7900" font-size="14.5" >Repos</text>
+<text x="77.4075" y="715" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="715" fill="#a5d6ff" font-size="14.5" text-anchor="end">1</text>
+<path d="M97.5842 713.6H403.7" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="735" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="735" fill="#ff7900" font-size="14.5" >Commits</text>
+<text x="94.9525" y="735" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="205.464" y="735" fill="#a5d6ff" font-size="14.5" text-anchor="end">8,006</text>
+<path d="M115.129 733.6H151.075" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="219.5" y="735" fill="#c9d1d9" font-size="14.5" text-anchor="middle">|</text>
+<text x="233.536" y="735" fill="#ff7900" font-size="14.5" >Followers</text>
+<text x="312.488" y="735" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="735" fill="#a5d6ff" font-size="14.5" text-anchor="end">3</text>
+<path d="M332.665 733.6H403.7" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="755" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="33.545" y="755" fill="#ff7900" font-size="14.5" >Lines of Code</text>
+<text x="147.587" y="755" fill="#c9d1d9" font-size="14.5" >:</text>
+<text x="423" y="755" fill="#a5d6ff" font-size="14.5" text-anchor="end">6,645,782</text>
+<path d="M167.764 753.6H333.521" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 5.9725"/>
+<text x="16" y="775" fill="#647487" font-size="14.5" font-weight="bold">.</text>
+<text x="423" y="775" text-anchor="end" font-size="14.5" fill="#c9d1d9"><tspan fill="#a5d6ff"></tspan>(<tspan fill="#39c45a">7,361,572++</tspan>, <tspan fill="#ff6057">715,790--</tspan>)</text>
+<text x="16" y="812" fill="#ff7900" font-size="14.5" font-weight="bold">&gt;</text>
+<rect x="33.545" y="810" width="8.7725" height="2.5" fill="#ff7900"/>
 </g>
 </svg>

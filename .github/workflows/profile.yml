@@ -1,0 +1,53 @@
+name: Refresh profile
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile
+  cancel-in-progress: false
+
+jobs:
+  count:
+    if: github.repository == 'pyuysig/pyuysig' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    outputs:
+      totals: ${{ steps.count.outputs.totals }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Calculate aggregate totals
+        id: count
+        env:
+          GH_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: python3 -I scripts/count.py
+
+  publish:
+    needs: count
+    if: github.repository == 'pyuysig/pyuysig' && github.ref == 'refs/heads/main' && !cancelled()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+      - name: Render profile
+        env:
+          TOTALS: ${{ needs.count.outputs.totals }}
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I scripts/render.py
+      - name: Publish changed cards
+        run: |
+          git add -- assets/terminal.svg assets/terminal-mobile.svg assets/contributions.svg assets/contributions-mobile.svg scripts/totals.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh profile metrics'
+            git push origin HEAD:main
+          fi

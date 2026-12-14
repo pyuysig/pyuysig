@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 488" width="960" height="488" role="img">
-<title>pyuysig · 100+ CVEs · Security Research, Open Source Tools, Automation</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 606" width="960" height="606" role="img">
+<title>pyuysig · 100+ CVEs · Security Researcher &amp; Developer</title>
 <rect width="100%" height="100%" rx="14" fill="#161b22"/>
 <g font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-variant-ligatures="none">
-<g transform="translate(16 53)" font-size="8.937" fill="#c9d1d9" xml:space="preserve"><text x="0" y="7.84" textLength="231.35" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text>
+<g transform="translate(14 108)" font-size="8.937" fill="#c9d1d9" xml:space="preserve"><text x="0" y="7.84" textLength="231.35" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text>
 <text x="0" y="17.63" textLength="263.63" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
 <text x="0" y="27.43" textLength="285.15" lengthAdjust="spacingAndGlyphs">                   <tspan fill="#df794e">++.:..:..:..:..:..:..:..:..:..:+++</tspan></text>
 <text x="0" y="37.22" textLength="295.92" lengthAdjust="spacingAndGlyphs">                <tspan fill="#df794e">++:..:..:..:..:..:..:..:..:..:..:..:.++</tspan></text>
@@ -41,86 +41,127 @@
 <text x="0" y="360.45" textLength="285.15" lengthAdjust="spacingAndGlyphs">                  <tspan fill="#df794e">+++:..:..:..:..:..:..:..:..:..:.+++</tspan></text>
 <text x="0" y="370.25" textLength="263.63" lengthAdjust="spacingAndGlyphs">                      <tspan fill="#df794e">++++:..:..:..:..:..:..:++++</tspan></text>
 <text x="0" y="380.04" textLength="231.35" lengthAdjust="spacingAndGlyphs">                            <tspan fill="#df794e">+++++++++++++++</tspan></text></g>
-<text x="422" y="32" fill="#ff7900" font-size="16" font-weight="bold">ryx2zvn0@github</text>
-<path d="M576.88 26.88H943" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="422" y="55" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="55" fill="#ff7900" font-size="16" >User</text>
-<text x="480.08" y="55" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="55" fill="#a5d6ff" font-size="16" text-anchor="end">@pyuysig</text>
-<path d="M502.344 53.6H853.944" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="78" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="78" fill="#ff7900" font-size="16" >Joined</text>
-<text x="499.44" y="78" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="78" fill="#a5d6ff" font-size="16" text-anchor="end">04 Mar 2022</text>
-<path d="M521.704 76.6H824.904" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="101" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="101" fill="#ff7900" font-size="16" >Uptime</text>
-<text x="499.44" y="101" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="101" fill="#a5d6ff" font-size="16" text-anchor="end">4 years, 9 months, 10 days</text>
-<path d="M521.704 99.6H679.704" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="124" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="422" y="147" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="147" fill="#ff7900" font-size="16" >Interests[0]</text>
-<text x="557.52" y="147" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="147" fill="#a5d6ff" font-size="16" text-anchor="end">Security Research</text>
-<path d="M579.784 145.6H766.824" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="170" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="170" fill="#ff7900" font-size="16" >Interests[1]</text>
-<text x="557.52" y="170" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="170" fill="#a5d6ff" font-size="16" text-anchor="end">Open Source Tools</text>
-<path d="M579.784 168.6H766.824" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="193" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="193" fill="#ff7900" font-size="16" >Interests[2]</text>
-<text x="557.52" y="193" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="193" fill="#a5d6ff" font-size="16" text-anchor="end">Automation</text>
-<path d="M579.784 191.6H834.584" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="216" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="422" y="239" fill="#c9d1d9" font-size="16" >─ Security Research</text>
-<path d="M615.6 233.88H943" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="422" y="262" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="262" fill="#ff7900" font-size="16" >CVEs</text>
-<text x="480.08" y="262" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="262" fill="#56d364" font-size="18" text-anchor="end" font-weight="bold">100+</text>
-<path d="M502.344 260.6H892.664" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="285" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="285" fill="#ff7900" font-size="16" >Public Notes</text>
-<text x="557.52" y="285" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="285" fill="#a5d6ff" font-size="16" text-anchor="end">gist.github.com/pyuysig</text>
-<path d="M579.784 283.6H708.744" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="308" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="308" fill="#ff7900" font-size="16" >Format</text>
-<text x="499.44" y="308" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="308" fill="#a5d6ff" font-size="16" text-anchor="end">Markdown</text>
-<path d="M521.704 306.6H853.944" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="331" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="331" fill="#ff7900" font-size="16" >Latest Note</text>
-<text x="547.84" y="331" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="331" fill="#a5d6ff" font-size="16" text-anchor="end">CVE-2026-50892</text>
-<path d="M570.104 329.6H795.864" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="354" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="422" y="377" fill="#c9d1d9" font-size="16" >─ GitHub Stats · 14 Dec 2026</text>
-<path d="M702.72 371.88H943" stroke="#c9d1d9" stroke-width="1.4"/>
-<text x="422" y="400" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="400" fill="#ff7900" font-size="16" >Public Gists</text>
-<text x="557.52" y="400" fill="#c9d1d9" font-size="16" >:</text>
-<text x="667.012" y="400" fill="#a5d6ff" font-size="16" text-anchor="end">26</text>
-<path d="M579.784 398.6H636.036" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="682.5" y="400" fill="#c9d1d9" font-size="16" text-anchor="middle">|</text>
-<text x="697.988" y="400" fill="#ff7900" font-size="16" >Starred</text>
-<text x="765.748" y="400" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="400" fill="#a5d6ff" font-size="16" text-anchor="end">410</text>
-<path d="M788.012 398.6H902.344" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="423" fill="#647487" font-size="16" font-weight="bold">.</text>
-<text x="441.36" y="423" fill="#ff7900" font-size="16" >Followers</text>
-<text x="528.48" y="423" fill="#c9d1d9" font-size="16" >:</text>
-<text x="667.012" y="423" fill="#a5d6ff" font-size="16" text-anchor="end">3</text>
-<path d="M550.744 421.6H645.716" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="682.5" y="423" fill="#c9d1d9" font-size="16" text-anchor="middle">|</text>
-<text x="697.988" y="423" fill="#ff7900" font-size="16" >Following</text>
-<text x="785.108" y="423" fill="#c9d1d9" font-size="16" >:</text>
-<text x="943" y="423" fill="#a5d6ff" font-size="16" text-anchor="end">28</text>
-<path d="M807.372 421.6H912.024" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.88"/>
-<text x="422" y="465.55" fill="#ff7900" font-size="16" font-weight="bold">&gt;</text>
-<rect x="441.36" y="463.55" width="9.68" height="2.5" fill="#ff7900"/>
+<text x="416" y="30" fill="#ff7900" font-size="15.2" font-weight="bold">ryx2zvn0@pyuysig</text>
+<path d="M572.332 25.136H943" stroke="#c9d1d9" stroke-width="1.4"/>
+<text x="416" y="49.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="49.2" fill="#ff7900" font-size="15.2" >OS</text>
+<text x="452.784" y="49.2" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="49.2" fill="#a5d6ff" font-size="15.2" text-anchor="end">macOS</text>
+<path d="M473.935 47.8H885.985" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="68.4" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="68.4" fill="#ff7900" font-size="15.2" >Uptime</text>
+<text x="489.568" y="68.4" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="68.4" fill="#a5d6ff" font-size="15.2" text-anchor="end">4 years, 9 months, 10 days</text>
+<path d="M510.719 67H692.869" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="87.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="87.6" fill="#ff7900" font-size="15.2" >Host</text>
+<text x="471.176" y="87.6" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="87.6" fill="#a5d6ff" font-size="15.2" text-anchor="end">github.com/pyuysig</text>
+<path d="M492.327 86.2H766.437" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="106.8" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="106.8" fill="#ff7900" font-size="15.2" >Kernel</text>
+<text x="489.568" y="106.8" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="106.8" fill="#a5d6ff" font-size="15.2" text-anchor="end">Security Researcher &amp; Developer</text>
+<path d="M510.719 105.4H646.889" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="126" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="126" fill="#ff7900" font-size="15.2" >CVEs</text>
+<text x="471.176" y="126" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="126" fill="#56d364" font-size="17.2" text-anchor="end" font-weight="bold">100+</text>
+<path d="M492.327 124.6H895.181" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="145.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="416" y="164.4" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="164.4" fill="#ff7900" font-size="15.2" >Languages.Programming</text>
+<text x="627.508" y="164.4" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="164.4" fill="#a5d6ff" font-size="15.2" text-anchor="end">TypeScript, Go, Python, C++</text>
+<path d="M648.659 163H683.673" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="183.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="183.6" fill="#ff7900" font-size="15.2" >Languages.Computer</text>
+<text x="599.92" y="183.6" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="183.6" fill="#a5d6ff" font-size="15.2" text-anchor="end">HTML, CSS, SQL, YAML, GraphQL</text>
+<path d="M621.071 182.2H665.281" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="202.8" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="416" y="222" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="222" fill="#ff7900" font-size="15.2" >Focus.Code</text>
+<text x="526.352" y="222" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="222" fill="#a5d6ff" font-size="15.2" text-anchor="end">Secure Code Review</text>
+<path d="M547.503 220.6H766.437" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="241.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="241.2" fill="#ff7900" font-size="15.2" >Focus.Research</text>
+<text x="563.136" y="241.2" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="241.2" fill="#a5d6ff" font-size="15.2" text-anchor="end">Vulnerability Discovery</text>
+<path d="M584.287 239.8H720.457" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="260.4" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="260.4" fill="#ff7900" font-size="15.2" >Focus.AI</text>
+<text x="507.96" y="260.4" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="260.4" fill="#a5d6ff" font-size="15.2" text-anchor="end">LLM Agent Security</text>
+<path d="M529.111 259H766.437" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="279.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="279.6" fill="#ff7900" font-size="15.2" >Focus.Defense</text>
+<text x="553.94" y="279.6" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="279.6" fill="#a5d6ff" font-size="15.2" text-anchor="end">Cyber Deception &amp; Honeypots</text>
+<path d="M575.091 278.2H683.673" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="298.8" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="298.8" fill="#ff7900" font-size="15.2" >Focus.Threats</text>
+<text x="553.94" y="298.8" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="298.8" fill="#a5d6ff" font-size="15.2" text-anchor="end">Malware Analysis</text>
+<path d="M575.091 297.4H784.829" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="318" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="318" fill="#ff7900" font-size="15.2" >Focus.Testing</text>
+<text x="553.94" y="318" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="318" fill="#a5d6ff" font-size="15.2" text-anchor="end">Penetration Testing</text>
+<path d="M575.091 316.6H757.241" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="337.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="337.2" fill="#ff7900" font-size="15.2" >Focus.Ops</text>
+<text x="517.156" y="337.2" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="337.2" fill="#a5d6ff" font-size="15.2" text-anchor="end">Red &amp; Blue Team Exercises</text>
+<path d="M538.307 335.8H702.065" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="356.4" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="416" y="375.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="375.6" fill="#ff7900" font-size="15.2" >Dev.AI</text>
+<text x="489.568" y="375.6" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="375.6" fill="#a5d6ff" font-size="15.2" text-anchor="end">AI Agents &amp; Automation</text>
+<path d="M510.719 374.2H729.653" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="394.8" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="394.8" fill="#ff7900" font-size="15.2" >Dev.Tools</text>
+<text x="517.156" y="394.8" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="394.8" fill="#a5d6ff" font-size="15.2" text-anchor="end">Open Source Security Tools</text>
+<path d="M538.307 393.4H692.869" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="414" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="414" fill="#ff7900" font-size="15.2" >Dev.OffSec</text>
+<text x="526.352" y="414" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="414" fill="#a5d6ff" font-size="15.2" text-anchor="end">Malware Development &amp; AV Evasion</text>
+<path d="M547.503 412.6H637.693" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="433.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="416" y="452.4" fill="#c9d1d9" font-size="15.2" >─ Contact</text>
+<path d="M507.96 447.536H943" stroke="#c9d1d9" stroke-width="1.4"/>
+<text x="416" y="471.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="471.6" fill="#ff7900" font-size="15.2" >Email</text>
+<text x="480.372" y="471.6" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="471.6" fill="#a5d6ff" font-size="15.2" text-anchor="end">yu4ys@outlook.com</text>
+<path d="M501.523 470.2H775.633" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="490.8" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="416" y="510" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="510" fill="#ff7900" font-size="15.2" >Repos</text>
+<text x="480.372" y="510" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="510" fill="#a5d6ff" font-size="15.2" text-anchor="end">1</text>
+<path d="M501.523 508.6H922.769" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="529.2" fill="#647487" font-size="15.2" font-weight="bold">.</text>
+<text x="434.392" y="529.2" fill="#ff7900" font-size="15.2" >Commits</text>
+<text x="498.764" y="529.2" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="664.786" y="529.2" fill="#a5d6ff" font-size="15.2" text-anchor="end">8,006</text>
+<path d="M519.915 527.8H607.771" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="679.5" y="529.2" fill="#c9d1d9" font-size="15.2" text-anchor="middle">|</text>
+<text x="694.214" y="529.2" fill="#ff7900" font-size="15.2" >Followers</text>
+<text x="776.978" y="529.2" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="943" y="529.2" fill="#a5d6ff" font-size="15.2" text-anchor="end">3</text>
+<path d="M798.128 527.8H922.769" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="434.392" y="548.4" fill="#ff7900" font-size="15.2" >Lines of Code</text>
+<text x="553.94" y="548.4" fill="#c9d1d9" font-size="15.2" >:</text>
+<text x="630.336" y="548.4" fill="#a5d6ff" font-size="15.2" text-anchor="end"></text>
+<path d="M575.091 547H619.301" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
+<text x="416" y="548.4" fill="#647487" font-size="15.2" >.</text>
+<text x="943" y="548.4" text-anchor="end" font-size="15.2" fill="#c9d1d9"><tspan fill="#a5d6ff">6,645,782 </tspan>(<tspan fill="#39c45a">7,361,572++</tspan>, <tspan fill="#ff6057">715,790--</tspan>)</text>
+<text x="416" y="583.92" fill="#ff7900" font-size="15.2" font-weight="bold">&gt;</text>
+<rect x="434.392" y="581.92" width="9.196" height="2.5" fill="#ff7900"/>
 </g>
 </svg>

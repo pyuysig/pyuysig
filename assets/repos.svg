@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="56" viewBox="0 0 320 56">
-<g transform="translate(10 0)"><title>REPOS</title>
-<path fill="#3a414a" d="M3 0H307V3H310V53H307V56H3V53H0V3H3Z"/>
-<path fill="#161b22" d="M6 3H304V6H307V50H304V53H6V50H3V6H6Z"/>
-<path fill="#e17d59" d="M6 50h298v3H6z"/>
-<path fill="#e17d59" transform="translate(101 13)" fill-rule="evenodd" d="M0 0h24v22h-3v2h3v2h-9v-3h3v-2H6v2H3v-2H0z M4 3v15h17V3z M7 5h3v3H7z M7 9h3v3H7z M7 13h3v3H7z M6 21h7v7h-2v-2H8v2H6z"/>
-<text font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="19" x="141" y="33.5" fill="#c9d1d9">REPOS</text>
-</g></svg>
