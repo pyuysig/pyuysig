@@ -1,3 +1,5 @@
+from collections import Counter
+from datetime import datetime, timedelta, timezone
 import json
 import os
 from pathlib import Path
@@ -30,22 +32,35 @@ def pages(source, path, **values):
         values['cursor'] = page['pageInfo']['endCursor']
 
 
+def calendar(counts, today):
+    first = today - timedelta(days=364)
+    values = [counts[first + timedelta(days=i)] for i in range(365)]
+    active = sorted(n for n in values if n)
+    limits = [active[(len(active)-1)*i//4] for i in (1, 2, 3)] if active else []
+    levels = ''.join(str(1 + sum(n > bound for bound in limits)) if n else '0' for n in values)
+    return dict(end=today.isoformat(), total=sum(values), levels=levels)
+
+
 def aggregate():
     viewer = query('query { viewer { id login } }')['viewer']
     if viewer['login'] != 'pyuysig':
         raise ValueError
     repositories = pages('''query($cursor: String) {
       viewer {
-        repositories(first:100, after:$cursor, ownerAffiliations:[OWNER], isFork:false) {
+        repositories(first:100, after:$cursor, ownerAffiliations:[OWNER]) {
           pageInfo { hasNextPage endCursor }
-          nodes { defaultBranchRef { target { ... on Commit { id } } } }
+          nodes { isFork defaultBranchRef { target { ... on Commit { id } } } }
         }
       }
     }''', ('viewer', 'repositories'))
     seen = set()
-    added = deleted = 0
+    zone = timezone(timedelta(hours=8))
+    today = datetime.now(zone).date()
+    daily = Counter()
+    repos = added = deleted = 0
     for repo in repositories:
-        if repo['defaultBranchRef'] is None:
+        repos += 1
+        if repo['isFork'] or repo['defaultBranchRef'] is None:
             continue
         head = repo['defaultBranchRef']['target']['id']
         changes = pages('''query($head:ID!, $user:ID!, $cursor:String) {
@@ -53,7 +68,7 @@ def aggregate():
             ... on Commit {
               history(first:100, after:$cursor, author:{id:$user}) {
                 pageInfo { hasNextPage endCursor }
-                nodes { oid additions deletions parents(first:2) { totalCount } }
+                nodes { oid committedDate additions deletions parents(first:2) { totalCount } }
               }
             }
           }
@@ -62,6 +77,8 @@ def aggregate():
             if change['oid'] in seen:
                 continue
             seen.add(change['oid'])
+            when = datetime.fromisoformat(change['committedDate'].replace('Z', '+00:00'))
+            daily[when.astimezone(zone).date()] += 1
             if change['parents']['totalCount'] < 2:
                 added += change['additions']
                 deleted += change['deletions']
@@ -69,6 +86,7 @@ def aggregate():
     saved = json.loads(Path(__file__).with_name('totals.json').read_text())
     if any(totals[k] < saved[k] for k in totals):
         raise ValueError
+    totals.update(repos=repos, activity=calendar(daily, today))
     return totals
 
 
