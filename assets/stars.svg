@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="56" viewBox="0 0 320 56">
+<g transform="translate(5 0)"><title>STARS</title>
+<path fill="#3a414a" d="M3 0H307V3H310V53H307V56H3V53H0V3H3Z"/>
+<path fill="#161b22" d="M6 3H304V6H307V50H304V53H6V50H3V6H6Z"/>
+<path fill="#a5d6ff" d="M6 50h298v3H6z"/>
+<path fill="#a5d6ff" transform="translate(101 13)" fill-rule="evenodd" d="M12 0h4v4h2v4h10v4h-3v3h-3v5h2v6h-5v-3h-3v-2h-4v2H9v3H4v-6h2v-5H3v-3H0V8h10V4h2z M13 8v3H7v2h3v2h1v4h2v-2h2v2h2v-4h1v-2h3v-2h-6V8z"/>
+<text font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="19" x="141" y="33.5" fill="#c9d1d9">STARS</text>
+</g></svg>

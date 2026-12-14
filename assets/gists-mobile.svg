@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="172" height="56" viewBox="0 0 172 56">
+<g transform="translate(0 0)"><title>GISTS</title>
+<path fill="#3a414a" d="M3 0H161V3H164V53H161V56H3V53H0V3H3Z"/>
+<path fill="#161b22" d="M6 3H158V6H161V50H158V53H6V50H3V6H6Z"/>
+<path fill="#ff7900" d="M6 50h152v3H6z"/>
+<path fill="#ff7900" transform="translate(24 13)" fill-rule="evenodd" d="M0 0h28v20H16v3h6v3H6v-3h6v-3H0z M3 3v14h22V3z M6 6h3v3H6z M9 9h3v3H9z M6 12h3v3H6z M14 12h6v3h-6z"/>
+<text font-family="ui-monospace,'SFMono-Regular',Menlo,Consolas,'Liberation Mono','Courier New',monospace" font-size="24" x="62" y="35.5" fill="#c9d1d9">GISTS</text>
+</g></svg>
