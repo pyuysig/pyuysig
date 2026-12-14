@@ -83,16 +83,13 @@ def terminal(profile, stats, today, mobile):
         items = [portrait(135, 15, 170)]
     else:
         width, left, y, size, step = 960, 416, 30, 15.2, 19.2
-        items = [portrait(14, 102, 382)]
+        items = [portrait(14, 93, 382)]
     right = width - 17
     cw = size * .605
 
-    def heading(label, first=False):
+    def heading(label):
         nonlocal y
-        if not first:
-            label = '─ ' + label
-        style = 'font-weight="bold"' if first else ''
-        items.append(text(left, y, label, KEY if first else TEXT, size, style))
+        items.append(text(left, y, label, KEY, size, 'font-weight="bold"'))
         items.append(f'<path d="M{left+(len(label)+1)*cw:g} {y-size*.32:g}H{right}" stroke="{TEXT}" stroke-width="1.4"/>')
         y += step
 
@@ -118,7 +115,7 @@ def terminal(profile, stats, today, mobile):
                 field(label, value, left + 2*cw)
         y += step
 
-    heading(f"ryx2zvn0@{USER}", True)
+    heading(f"ryx2zvn0@{USER}")
     row('OS', 'Windows, Linux, Android')
     row('Uptime', uptime(start, today))
     row('Host', 'github.com/pyuysig')
@@ -140,7 +137,6 @@ def terminal(profile, stats, today, mobile):
     row('Dev.Tools', 'Open Source Security Tools')
     row('Dev.OffSec', 'Malware Dev & AV Evasion' if mobile else 'Malware Development & AV Evasion')
     row()
-    heading('Contact')
     row('Email', 'yu4ys@outlook.com')
     row('Repos', stats['repos'])
     row('Commits', f"{stats['commits']:,}", ('Followers', f"{profile['followers']:,}"))
@@ -168,7 +164,7 @@ def terminal(profile, stats, today, mobile):
     return svg(width, round(y+22), f"{USER} · {VULNERABILITY_TOTAL} vulnerabilities discovered · Security Researcher & Developer", '\n'.join(items))
 
 
-def chase(x, y, pitch, columns, mobile):
+def chase(x, y, pitch, columns, mobile, tiles, empty):
     rows = 14 if mobile else 7
     scale = pitch / 12
     points = []
@@ -183,25 +179,32 @@ def chase(x, y, pitch, columns, mobile):
     points[-1] = (last_x, last_y, 180 if mobile else 0)
     points.append((last_x+direction*14*pitch, last_y, 0))
     length = sum(abs(b[0]-a[0])+abs(b[1]-a[1]) for a,b in zip(points, points[1:]))
-    position, facing = [], []
+    position, facing, arrivals = [], [], {}
     distance = 0
     px, py, _ = points[0]
-    for xx, yy, angle in points:
+    for i, (xx, yy, angle) in enumerate(points):
         distance += abs(xx-px) + abs(yy-py)
+        if i % 2 == 1 and i <= 2*rows:
+            row = i // 2
+            for col in range(columns):
+                steps = col if row % 2 == 0 else columns-1-col
+                arrivals[row, col] = (distance + steps*pitch) / length
         t = f'{100*distance/length:.4f}%'
         position.append(f'{t}{{transform:translate({xx:.2f}px,{yy:.2f}px)}}')
         facing.append(f'{t}{{transform:rotate({angle}deg)}}')
         px, py = xx, yy
     duration = length/pitch * .083
-    phase = (.65*columns+13+(3*columns if mobile else 0))*.083
     css = [
         '@keyframes route {' + ''.join(position) + '}',
         '@keyframes turn {' + ''.join(facing) + '}',
         '@keyframes swap {0%{opacity:1}50%,100%{opacity:0}}',
         '.frame2{opacity:0}',
+        *[f'@keyframes {name}{{{arrivals[cell]*100:.4f}%,100%{{fill:{empty}}}}}' for cell, name in tiles.items()],
+        '@media(prefers-reduced-motion:reduce){.runner{display:none}}',
         '@media(prefers-reduced-motion:no-preference){',
-        f'.runner{{animation:route {duration:.4f}s linear infinite}}',
-        f'.head{{animation:turn {duration:.4f}s steps(1,end) {-phase:.4f}s infinite}}',
+        f'.lit{{animation:var(--hit) {duration:.4f}s step-end infinite}}',
+        f'.runner{{animation:route {duration:.4f}s linear infinite backwards}}',
+        f'.head{{animation:turn {duration:.4f}s steps(1,end) infinite}}',
         '.frame1,.frame2{animation:swap .30s steps(1,end) infinite}',
         '.frame2{animation-delay:-.15s}',
         '}'
@@ -211,8 +214,7 @@ def chase(x, y, pitch, columns, mobile):
     out = ['<style>'+''.join(css)+'</style>', f'<clipPath id="grid">{clip}</clipPath>', '<g clip-path="url(#grid)">']
     for i in range(4):
         lag = (0, 5, 8, 11)[i]
-        base = x+(.65*columns-lag)*pitch
-        out.append(f'<g class="runner" transform="translate({base:g} {y+pitch*2:g})" style="animation-delay:{-phase+lag*.083:.4f}s">')
+        out.append(f'<g class="runner" style="animation-delay:{lag*.083:.4f}s">')
         if i == 0:
             out.append(f'<g class="head"><g transform="scale({scale:g})" fill="{KEY}">'
                        '<path class="frame1" d="M-3-6H3V-5H5V-4H6V-3H3V-2H1V-1H-1V1H1V2H3V3H6V4H5V5H3V6H-3V5H-5V3H-6V-3H-5V-5H-3Z"/>'
@@ -244,8 +246,14 @@ def activity(days, total, mobile):
     side = pitch-3.3
     top = 56 if mobile else 59
     out = [text(15, 27, title, TEXT, 14)]
-    def block(x, y, level):
-        return f'<rect x="{x:.2f}" y="{y:.2f}" width="{side:.2f}" height="{side:.2f}" rx="2.5" fill="{colors[level]}"/>'
+    tiles = {}
+    def block(x, y, level, cell=None):
+        animation = ''
+        if cell is not None and level:
+            name = f'eat{len(tiles)}'
+            tiles[cell] = name
+            animation = f' class="lit" style="--hit:{name}"'
+        return f'<rect x="{x:.2f}" y="{y:.2f}" width="{side:.2f}" height="{side:.2f}" rx="2.5" fill="{colors[level]}"{animation}/>'
     for panel in range(2 if mobile else 1):
         origin = top+panel*134
         for i, day in [(1, 'Mon'), (3, 'Wed'), (5, 'Fri')]:
@@ -263,13 +271,13 @@ def activity(days, total, mobile):
                     out.append(text(x, origin-8, month_abbr[day.month], '#8090a3', 11.5))
                     last_label = col
                 last_month = day.month
-            out.append(block(x, origin+row*pitch, level))
+            out.append(block(x, origin+row*pitch, level, (panel*7+row, col)))
     legend = width-53-5*pitch
     out.append(text(legend-37, height-15, 'Less', '#8090a3', 11.5))
     for n in range(5):
         out.append(block(legend+n*pitch, height-19-side/2, n))
     out.append(text(width-47, height-15, 'More', '#8090a3', 11.5))
-    out.append(chase(left+side/2, top+side/2, pitch, cols, mobile))
+    out.append(chase(left+side/2, top+side/2, pitch, cols, mobile, tiles, colors[0]))
     return svg(width, height, title, '\n'.join(out))
 
 
