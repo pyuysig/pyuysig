@@ -51,7 +51,7 @@
 <text x="416" y="68.4" fill="#647487" font-size="15.2" font-weight="bold">.</text>
 <text x="434.392" y="68.4" fill="#ff7900" font-size="15.2" >Uptime</text>
 <text x="489.568" y="68.4" fill="#c9d1d9" font-size="15.2" >:</text>
-<text x="943" y="68.4" fill="#a5d6ff" font-size="15.2" text-anchor="end">4 years, 9 months, 14 days</text>
+<text x="943" y="68.4" fill="#a5d6ff" font-size="15.2" text-anchor="end">4 years, 9 months, 15 days</text>
 <path d="M510.719 67H692.869" stroke="#647487" stroke-width="2.8" stroke-dasharray="2.8 6.396"/>
 <text x="416" y="87.6" fill="#647487" font-size="15.2" font-weight="bold">.</text>
 <text x="434.392" y="87.6" fill="#ff7900" font-size="15.2" >Host</text>
